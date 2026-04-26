@@ -2,15 +2,7 @@ function twoSort(s) {
 
   let firstEl = s.sort()[0]
 
-  let firstElArr = firstEl.split('')
-
-  for (let i = 0; i < firstElArr.length - 1; i++) {
-
-    firstElArr[i] = firstElArr[i].concat('***')
-  }
-
-  return firstElArr.join('')
-
+  return firstEl.split('').join('***')
 }
 
 console.log(twoSort(['yo', 'hey', 'ho']))
